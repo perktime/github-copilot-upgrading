@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# This project still includes a legacy setup.py for backward compatibility.
+# With this pyproject.toml present, modern installers (pip) will use the
+# PEP 517 build backend above to build wheels. To install for development,
+# create and activate a virtual environment and run:
+#
+#   pip install -e .
+#
+# Or to build a wheel locally:
+#
+#   python -m build
+
+[project]
+name = "guachi"
+version = "0.0.6"
+description = "Global, persistent configurations as dictionaries"
+readme = "README.rst"
+authors = [ { name = "Alfredo Deza", email = "alfredodeza@gmail.com" } ]
+license = "MIT"
+keywords = ["configuration management", "persistent dictionaries", "dictionary", "parse", "map", "mapping"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Build Tools",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+# No install-time dependencies listed in the legacy setup.py.
+
+[tool.setuptools.packages.find]
+include = ["guachi", "guachi.*"]
+
+[tool.setuptools]
+include-package-data = true

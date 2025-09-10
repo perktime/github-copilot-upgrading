@@ -1,0 +1,7 @@
+include setup.py
+# distribute_setup.py intentionally excluded from source distributions and wheels
+# because this project no longer performs runtime bootstrapping. It remains
+# in the repository for historical/reference purposes but is not distributed.
+include guachi/tests/*
+include docs/*
+
